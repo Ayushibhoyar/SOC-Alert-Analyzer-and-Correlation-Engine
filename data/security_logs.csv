@@ -1,0 +1,10 @@
+timestamp,source_ip,username,host,event_type,status,details
+2026-12-02 10:01:00,192.168.1.105,admin,WIN01,login,failed,Incorrect password
+2026-12-02 10:02:00,192.168.1.105,admin,WIN01,login,failed,Incorrect password
+2026-12-02 10:03:00,192.168.1.105,admin,WIN01,login,failed,Incorrect password
+2026-12-02 10:04:00,192.168.1.105,admin,WIN01,login,success,Successful login
+2026-12-02 10:05:00,192.168.1.105,admin,WIN01,powershell,suspicious,Encoded PowerShell command detected
+2026-12-02 10:06:00,192.168.1.105,admin,WIN01,network,suspicious,Unusual outbound connection
+2026-12-02 10:10:00,192.168.1.110,user1,WIN02,login,success,Normal login
+2026-12-02 10:12:00,192.168.1.115,user2,WIN03,login,failed,Incorrect password
+2026-12-02 10:15:00,192.168.1.120,user3,WIN04,login,success,Normal login
